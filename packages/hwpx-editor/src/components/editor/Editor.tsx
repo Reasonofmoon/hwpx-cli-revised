@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useCallback } from "react";
-import { HwpxDocument } from "@ubermensch1218/hwpxcore";
+import { HwpxDocument } from "@masteroflearning/hwpxcore";
 import { useEditorStore } from "@/lib/store";
 import { ensureSkeletonLoaded } from "@/lib/skeleton-loader";
 import { MenuBar } from "../toolbar/MenuBar";

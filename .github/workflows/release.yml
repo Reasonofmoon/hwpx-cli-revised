@@ -21,3 +21,11 @@ jobs:
       - run: pnpm --filter @masteroflearning/hwpxcore typecheck
       - run: pnpm --filter @masteroflearning/hwpxcore test
       - run: pnpm --filter @masteroflearning/hwpxcore build
+      - run: pnpm --filter @masteroflearning/hwpx-tools typecheck
+      - run: pnpm --filter @masteroflearning/hwpx-tools test
+      - run: pnpm --filter @masteroflearning/hwpx-tools build
+      - run: pnpm --filter @masteroflearning/hwpx-cli typecheck
+      - run: pnpm --filter @masteroflearning/hwpx-cli build
+      - run: pnpm --filter @masteroflearning/hwpx-mcp typecheck
+      - run: pnpm --filter @masteroflearning/hwpx-mcp build
+      - run: pnpm --filter @masteroflearning/hwpxeditor exec tsc --noEmit
